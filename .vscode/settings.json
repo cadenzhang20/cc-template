@@ -1,0 +1,17 @@
+{
+    "editor.formatOnSave": true,
+    "explorer.confirmDelete": false,
+    "files.autoSave": "afterDelay",
+    "python.defaultInterpreterPath": "python3",
+    "python.pyrefly.displayTypeErrors": "force-on",
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    "window.zoomLevel": 1,
+    "workbench.colorTheme": "Monokai Pro New",
+    "workbench.secondarySideBar.showLabels": false,
+    "workbench.productIconTheme": "feather-vscode",
+    "workbench.panel.showLabels": false,
+    "workbench.iconTheme": "bearded-icons",
+    "chat.disableAIFeatures": true,
+}

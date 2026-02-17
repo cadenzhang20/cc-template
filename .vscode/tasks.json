@@ -1,0 +1,51 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "run last",
+            "type": "shell",
+            // "command": "${command:python.interpreterPath}",
+            "command": "/bin/sh",
+            "args": [
+                "${workspaceFolder}/scripts/last_file.sh"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true,
+                "showReuseMessage": false
+            },
+            "icon": {
+                "id": "target",
+                "color": "terminal.ansiBlue"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "build cpp",
+            "type": "shell",
+            "command": "/bin/sh",
+            "args": [
+                "${workspaceFolder}/scripts/build_cpp.sh",
+                "${file}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "presentation": {
+                "reveal": "silent",
+                "panel": "dedicated"
+            },
+            "icon": {
+                "id": "info",
+                "color": "terminal.ansiBlack"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

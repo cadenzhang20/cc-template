@@ -1,0 +1,12 @@
+{
+    "recommendations": [
+        "ms-vscode.cpptools",
+        "streetsidesoftware.code-spell-checker",
+        "vadimcn.vscode-lldb",
+        "melishev.feather-vscode",
+        "charliermarsh.ruff",
+        "beardedbear.beardedicons",
+        "emilijanmb.monokai-pro-new",
+        "meta.pyrefly"
+    ]
+}
