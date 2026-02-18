@@ -24,5 +24,3 @@ build_args=(
 
 
 g++-15 "${build_args[@]}" "$file" -o "./$build_dir/$name"
-
-echo "Finished building $name.cpp"
