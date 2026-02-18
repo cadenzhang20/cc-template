@@ -7,8 +7,7 @@ where i.key='history.recentlyOpenedPathsList'
   and json_extract(e.value,'$.fileUri') glob '*.[cp][py]*'
 limit 1;
 ")
-scripts_dir=/Users/cadenz./VisualStudioProjects/Olympiads/scripts
-
+scripts_dir=./scripts
 extension="${filename##*.}"
 
 if [ "$extension" = "py" ]; then
